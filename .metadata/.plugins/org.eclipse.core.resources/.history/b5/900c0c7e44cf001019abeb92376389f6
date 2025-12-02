@@ -1,0 +1,12 @@
+package RESTAPI.in.rest;
+
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController
+public class WelcomeRestController 
+{
+	public String WelcomeMsg()
+	{
+		return "Welcome to Nashik";
+	}
+}

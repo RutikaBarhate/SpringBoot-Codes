@@ -1,0 +1,11 @@
+{
+	"name": "Rutika",
+	"from": "Nashik",
+	"to": "Pune",
+	"gender": "Female",
+	"addr": {
+		"cityF": "Nashik",
+		"state": "Maharashtr",
+		"country": "India"
+	}
+}

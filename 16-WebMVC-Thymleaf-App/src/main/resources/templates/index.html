@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+	<meta charset="utf-8">
+	<title>Insert Data</title>
+</head>
+<body>
+
+	<!-- Success Message -->
+	<p th:text="${msg}"></p>
+
+	<form th:action="@{/product}" th:object="${product}" method="post">
+		<table>
+			<tr>
+				<td>Product ID</td>
+				<td><input type="text" th:field="*{pid}" /></td>
+				<td>
+					<!-- Show error if any -->
+					<span th:if="${#fields.hasErrors('pid')}" th:errors="*{pid}"></span>
+				</td>
+			</tr>
+
+			<tr>
+				<td>Product Name</td>
+				<td><input type="text" th:field="*{pname}" /></td>
+				<td>
+					<span th:if="${#fields.hasErrors('pname')}" th:errors="*{pname}"></span>
+				</td>
+			</tr>
+
+			<tr>
+				<td>Product Price</td>
+				<td><input type="text" th:field="*{price}" /></td>
+				<td>
+					<span th:if="${#fields.hasErrors('price')}" th:errors="*{price}"></span>
+				</td>
+			</tr>
+
+			<tr>
+				<td></td>
+				<td><input type="submit" value="Submit" /></td>
+			</tr>
+		</table>
+	</form>
+
+</body>
+</html>

@@ -1,0 +1,12 @@
+package RESTAPI.in.rest;
+
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController
+public class GreetRestController 
+{
+	public String GreetMsg()
+	{
+		return "Good Marning";
+	}
+}

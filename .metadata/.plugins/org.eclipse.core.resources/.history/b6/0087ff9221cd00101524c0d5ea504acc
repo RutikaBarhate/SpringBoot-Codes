@@ -1,0 +1,25 @@
+package RESTAPI.in.controller;
+
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PostMapping;
+
+import RESTAPI.in.request.passenger;
+
+@Controller
+public class MakeMyTrip 
+{
+	@GetMapping("/")
+	public String index()
+	{
+		return "index";
+	}
+	
+	@PostMapping("/BookTicket")
+	public String BookTicket(passenger request)
+	
+	{
+		System.out.println(request);
+		return "success";
+	}
+}

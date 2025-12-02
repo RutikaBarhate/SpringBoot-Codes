@@ -1,0 +1,5 @@
+package RESTAPI.in.config;
+
+public class SwaggerConfig {
+
+}

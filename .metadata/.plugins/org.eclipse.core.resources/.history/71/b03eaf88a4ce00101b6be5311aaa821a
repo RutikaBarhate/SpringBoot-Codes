@@ -1,0 +1,5 @@
+package RESTAPI.in.exception;
+
+public class CustomerNotFoundException {
+
+}

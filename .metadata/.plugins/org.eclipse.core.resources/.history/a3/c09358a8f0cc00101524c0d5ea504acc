@@ -1,0 +1,25 @@
+package RESTAPI.in.rest;
+
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RestController;
+
+import RESTAPI.in.request.Passenger;
+import RESTAPI.in.responce.Ticket;
+
+@RestController
+public class ErailRestController 
+{
+	@PostMapping(
+			value = "/ticket",
+			consumes = {"application/xml" , "application/json"},
+			produces = {"application/xml\" , \"application/json"}
+			)
+	public Ticket bookTicket(@RequestBody Passenger passenger)
+	{
+		Ticket t = new Ticket();
+		t.setticketId(101);
+		t.settrainNum()
+		return t;
+	}
+}

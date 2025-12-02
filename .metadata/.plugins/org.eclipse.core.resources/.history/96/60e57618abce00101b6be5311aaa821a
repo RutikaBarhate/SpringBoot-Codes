@@ -1,0 +1,5 @@
+package RESTAPI.in.binding;
+
+public class User {
+
+}

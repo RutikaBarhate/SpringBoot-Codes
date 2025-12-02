@@ -1,0 +1,30 @@
+package RESTAPI.in.service;
+
+import org.springframework.http.ResponseEntity;
+import org.springframework.stereotype.Service;
+import org.springframework.web.client.RestTemplate;
+
+import RESTAPI.in.request.passenger;
+import RESTAPI.in.responce.Ticket;
+
+@Service
+public class MakeMyTripService 
+{
+	private static final String IRCTC_ENDPOINT = "http://3.110.190.17:8080/ticket";
+	
+	public Ticket processTicketBooking(passenger passenger)
+	{
+		RestTemplate rt = new RestTemplate();
+		
+		rt.postForEntity(IRCTC_ENDPOINT, passenger, Ticket.class);
+		ResponseEntity<Ticket> responseEntity = rt.postForEntity(IRCTC_ENDPOINT, passenger, Ticket.class);
+		int statusCode = responseEntity.getStatusCodeValue();
+		
+		if(statusCode == 202)
+		{
+			Ticket ticket= responseEntity.getBody();
+			return ticket;
+		}
+		return null;
+	}
+}

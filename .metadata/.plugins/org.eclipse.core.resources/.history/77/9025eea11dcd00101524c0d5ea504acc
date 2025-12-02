@@ -1,0 +1,12 @@
+package RESTAPI.in.controller;
+
+import org.springframework.stereotype.Controller;
+
+@Controller
+public class MakeMyTrip 
+{
+	public String index()
+	{
+		return "index";
+	}
+}

@@ -1,0 +1,30 @@
+package RESTAPI.in.controller;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Controller;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PostMapping;
+
+import RESTAPI.in.request.passenger;
+import RESTAPI.in.service.MakeMyTripService;
+
+@Controller
+public class MakeMyTrip 
+{
+	@Autowired
+	private MakeMyTripService service;
+	
+	@GetMapping("/")
+	public String index()
+	{
+		return "index";
+	}
+	
+	@PostMapping("/bookTicket")
+	public String bookTicket(passenger request)
+	
+	{
+		System.out.println(request);
+		return "success";
+	}
+}

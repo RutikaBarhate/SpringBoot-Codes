@@ -1,0 +1,5 @@
+package RESTAPI.in.repo;
+
+public class BookRepository {
+
+}

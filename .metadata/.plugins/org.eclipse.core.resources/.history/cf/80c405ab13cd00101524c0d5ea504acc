@@ -1,0 +1,5 @@
+package RESTAPI.in.request;
+
+public class passenger {
+
+}

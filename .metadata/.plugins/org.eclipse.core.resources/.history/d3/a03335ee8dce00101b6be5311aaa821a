@@ -1,0 +1,5 @@
+package RESTAPI.in.entity;
+
+public class Book {
+
+}

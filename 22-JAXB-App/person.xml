@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<person>
+	<addr>
+		<city>Nashik</city>
+		<country>India</country>
+		<state>Maharashtra</state>
+	</addr>
+	<gender>Female</gender>
+	<id>101</id>
+	<mail>rutikabarhate@gmail.com</mail>
+	<name>Rutika</name>
+</person>

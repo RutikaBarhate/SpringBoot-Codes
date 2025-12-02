@@ -1,0 +1,5 @@
+package RESTAPI.in.rest;
+
+public class WelcomeRestController {
+
+}

@@ -1,0 +1,5 @@
+spring.application.name=31-SB-ACTUATORS-App
+
+server.port=8080
+ 
+management.endpoints.web.exposure.include='*'

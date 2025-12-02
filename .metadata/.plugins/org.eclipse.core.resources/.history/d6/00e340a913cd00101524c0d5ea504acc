@@ -1,0 +1,5 @@
+package RESTAPI.in.responce;
+
+public class Ticket {
+
+}

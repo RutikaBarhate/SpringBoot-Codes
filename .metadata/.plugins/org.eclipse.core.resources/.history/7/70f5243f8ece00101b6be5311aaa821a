@@ -1,0 +1,13 @@
+package RESTAPI.in.entity;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.Table;
+
+@Entity
+@Table(name = "book_tbl")
+public class Book 
+{
+	private Integer bookId;
+	private String name;
+	private double price;
+}
